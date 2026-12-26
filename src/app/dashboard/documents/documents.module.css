@@ -1,0 +1,388 @@
+
+.page {
+  min-height: 100vh;
+  padding: 45px 24px;
+  background: #05070a;
+  color: #f4f7ff;
+}
+
+.container {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin: 20px 0 8px;
+}
+
+.header p,
+.sectionHeading p {
+  color: #929cac;
+  font-size: 14px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #aab5c5;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  color: white;
+}
+
+.refreshButton,
+.primaryButton,
+.searchForm button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 9px;
+  padding: 11px 16px;
+  color: white;
+  background: #171c26;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.refreshButton:hover,
+.primaryButton:hover,
+.searchForm button:hover {
+  background: #273246;
+}
+
+.refreshButton:disabled,
+.primaryButton:disabled,
+.searchForm button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.uploadCard,
+.searchCard,
+.documentsCard {
+  padding: 25px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 15px;
+  background: #0b0f16;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 23px;
+}
+
+.headingIcon,
+.documentIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  color: #b8caff;
+  background: rgba(83, 125, 255, 0.12);
+}
+
+.sectionHeading h2 {
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.sectionHeading p {
+  font-size: 13px;
+}
+
+.uploadCard form {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fileInput {
+  display: flex;
+  flex: 1;
+  min-height: 90px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 15px;
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+  border-radius: 11px;
+  color: #c8d3e5;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.fileInput:hover {
+  border-color: #829dff;
+  background: rgba(83, 125, 255, 0.06);
+}
+
+.fileInput span {
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.fileInput small {
+  color: #929cac;
+  font-size: 12px;
+}
+
+.fileInput input {
+  display: none;
+}
+
+.primaryButton {
+  min-height: 46px;
+  background: #4268df;
+  border-color: #4268df;
+  white-space: nowrap;
+}
+
+.primaryButton:hover {
+  background: #3456c2;
+}
+
+.searchForm {
+  display: flex;
+  gap: 10px;
+}
+
+.searchForm input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9px;
+  outline: none;
+  background: #070a10;
+  color: white;
+  font-size: 14px;
+}
+
+.searchForm input:focus {
+  border-color: #6c8cff;
+}
+
+.searchForm input::placeholder {
+  color: #697487;
+}
+
+.searchForm button {
+  background: #4268df;
+  border-color: #4268df;
+}
+
+.message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  margin-bottom: 18px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.error {
+  color: #ffb6b6;
+  background: rgba(255, 65, 65, 0.09);
+  border: 1px solid rgba(255, 65, 65, 0.2);
+}
+
+.success {
+  color: #a5efc0;
+  background: rgba(45, 200, 110, 0.09);
+  border: 1px solid rgba(45, 200, 110, 0.2);
+}
+
+.loading,
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 160px;
+  color: #929cac;
+  font-size: 14px;
+  text-align: center;
+}
+
+.empty h3 {
+  color: #e6ebf5;
+  font-size: 16px;
+}
+
+.empty p {
+  font-size: 13px;
+}
+
+.documentList {
+  display: flex;
+  flex-direction: column;
+}
+
+.documentItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.documentItem:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.documentInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.documentInfo h3 {
+  margin-bottom: 6px;
+  color: #eaf0fa;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.documentInfo p {
+  color: #929cac;
+  font-size: 12px;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 90, 90, 0.17);
+  border-radius: 9px;
+  background: rgba(255, 65, 65, 0.07);
+  color: #ff8585;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  background: rgba(255, 65, 65, 0.17);
+}
+
+.deleteButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.results {
+  margin-top: 22px;
+}
+
+.results h3 {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.resultItem {
+  padding: 15px;
+  margin-top: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9px;
+  background: #080c13;
+}
+
+.resultItem p {
+  color: #d6deeb;
+  font-size: 13px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.resultItem small {
+  display: block;
+  margin-top: 10px;
+  color: #929cac;
+}
+
+.emptySearch {
+  margin-top: 15px;
+  color: #929cac;
+  font-size: 13px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 650px) {
+  .page {
+    padding: 25px 15px;
+  }
+
+  .header {
+    align-items: flex-start;
+  }
+
+  .header h1 {
+    font-size: 27px;
+  }
+
+  .uploadCard,
+  .searchCard,
+  .documentsCard {
+    padding: 18px;
+  }
+
+  .uploadCard form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .searchForm {
+    flex-direction: column;
+  }
+
+  .searchForm button,
+  .primaryButton {
+    width: 100%;
+  }
+}
+
+
